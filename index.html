@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>السلكة: مصحف وتسميع</title>
+<meta name="description" content="تطبيق أندرويد مجاني للمصحف والتسميع بروايتي ورش وحفص. تقرأ فيتبعك كلمة كلمة، دون إنترنت.">
+<meta property="og:title" content="السلكة: مصحف وتسميع بروايتي ورش وحفص"><meta property="og:description" content="تقرأ فيتبعك كلمة كلمة. وقف إسلامي مجاني، بلا إعلانات.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://meissour.github.io/assalka/"><meta property="og:image" content="https://meissour.github.io/assalka/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ar_MA"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c332c"><link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Kufi;src:url(font/reem_kufi.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:Plex;src:url(font/plex_regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(font/plex_semibold.ttf);font-weight:600;font-display:swap}
+:root{color-scheme:light;--g:#0c332c;--g2:#14564a;--gold:#e3b95c;--paper:#f3f6ee;--ink:#14231f;--soft:#4b5d56}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:17px/1.8 Plex,Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:Kufi,Tahoma,sans-serif;font-weight:700;line-height:1.35}
+h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:20px;line-height:1.6}
+.band{padding:clamp(48px,7vw,92px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+.dark{background:var(--g);color:#f7f2e2}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:10px 34px;border-radius:16px;background:var(--gold);color:#1d1804;font-weight:600;font-size:21px;text-decoration:none}
+.btn:hover{background:#f0cb77}.btn svg{width:26px;flex:none}
+.alt{background:none;color:inherit;border:2px solid #7fb7a4;font-size:18px}.alt:hover{background:#ffffff1a}
+header{position:relative;background:radial-gradient(circle at 25% 40%,#17604f,var(--g) 68%);color:#f7f2e2;overflow:hidden}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,5vw,72px);align-items:end;max-width:1160px;margin:auto;padding:0 max(0px,0px)}
+header .wrap{padding:0 max(5vw,18px)}
+.words{align-self:center;padding:56px 0}
+h1{font-size:clamp(76px,13vw,150px);line-height:1.3;color:#f2cf7e}
+.lead{font-size:clamp(21px,2.6vw,29px);line-height:1.6;max-width:20em}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 14px}.meta{color:#b9d6cb;font-size:16px}
+.arch{position:relative;margin-top:56px;height:min(620px,120vw);background:#f3f6ee;border-radius:50% 50% 0 0/34% 34% 0 0;padding:clamp(70px,8vw,96px) 0 0;display:flex;justify-content:center;overflow:hidden;box-shadow:0 0 0 10px #0c332c,0 0 0 13px var(--gold)}
+.ph{border:9px solid #14181a;border-radius:34px;background:#14181a;overflow:hidden;box-shadow:0 18px 40px #0c332c40}.ph img{display:block;width:100%;height:auto;border-radius:25px}
+.arch .ph{width:min(74%,290px);height:max-content}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,84px);align-items:center;margin-top:clamp(48px,7vw,88px)}
+.row:first-child{margin-top:0}.row p{margin-top:12px;max-width:34em}
+.crop{border-radius:26px;overflow:hidden;border:1px solid #cfdcd2;background:#fff}.crop img{display:block;width:100%;aspect-ratio:1.18;object-fit:cover}
+.row:nth-child(even) .crop{order:-1}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;padding:0;list-style:none}.key li{display:flex;align-items:center;gap:9px}.key i{width:18px;height:18px;border-radius:5px}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 44px;margin-top:34px}.more p{color:#cfe2da}
+.vid{display:block;position:relative;margin-top:28px;border-radius:24px;overflow:hidden}.vid img{display:block;width:100%}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px;padding:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;background:#fff;border-radius:22px;padding:24px}ol li::before{content:counter(n);display:block;font:700 40px/1.2 Kufi;color:#a57a1c}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}.two ul{padding-inline-start:20px;margin-top:14px}.two li{margin-top:8px}
+code{font:14px/1.7 Consolas,monospace;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}.small{font-size:15px;color:var(--soft)}
+footer{background:#08251f;color:#cfe2da;text-align:center}footer p{margin-top:8px}
+@media(max-width:820px){.hero,.row,.two,ol,.more{grid-template-columns:minmax(0,1fr)}.words{padding:34px 0 0}.arch{margin-top:26px;height:460px;width:min(100%,400px);justify-self:center}.row .crop,.row:nth-child(even) .crop{order:0}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><svg aria-hidden="true"><defs><pattern id="z" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M50 0L64.6 14.6H85.4V35.4L100 50L85.4 64.6V85.4H64.6L50 100L35.4 85.4H14.6V64.6L0 50L14.6 35.4V14.6H35.4Z" transform="translate(10 10)" fill="none" stroke="#e3b95c" stroke-opacity=".13" stroke-width="1.6"/></pattern></defs><rect width="100%" height="100%" fill="url(#z)"/></svg>
+<div class="wrap"><div class="hero"><div class="words"><h1>السلكة</h1>
+<p class="lead">تقرأ القرآن، فيتبعك كلمة كلمة وينبهك إلى الخطأ. بروايتي ورش وحفص، ودون إنترنت.</p>
+<div class="acts"><a class="btn" href="https://github.com/meissour/assalka/releases/latest/download/assalka.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>حمّل التطبيق</a><a class="btn alt" href="#install">كيف تثبته؟</a></div>
+<p class="meta">مجاني، بلا إعلانات ولا حساب. النسخة 2.3، 101 ميغا، أندرويد 8 أو أحدث.</p></div>
+<div class="arch"><div class="ph"><img src="img/recite.jpg" width="590" height="1279" alt="شاشة التسميع: الكلمات المقروءة من سورة الضحى تلونت بالأخضر"></div></div></div></div></header>
+<main>
+<section class="band"><div class="in">
+<div class="row"><div><h2>ابدأ القراءة من أي موضع</h2><p>لا تختر سورة ولا صفحة. اضغط على الزر واقرأ، فيعرف التطبيق مكانك ويفتح صفحته.</p><ul class="key"><li><i style="background:#1f9254"></i>قراءة صحيحة</li><li><i style="background:#c8372d"></i>كلمة تبدلت</li><li><i style="background:#c9761a"></i>كلمة متروكة</li></ul></div><div class="crop"><img loading="lazy" src="img/hide.jpg" style="object-position:50% 0" alt="تسميع سورة الشرح والنص مخفي، وآية متروكة بالبرتقالي"></div></div>
+<div class="row"><div><h2>وبعدها ترى أخطاءك</h2><p>قائمة بالكلمات المتروكة والمتبدلة، وزر تسمع منه كل كلمة بصوت القارئ، عادية أو ببطء. وتبقى محفوظة لتراجعها.</p></div><div class="crop"><img loading="lazy" src="img/report.jpg" style="object-position:50% 9%" alt="ملخص التسميع: ثلاث كلمات متروكة من سورة الشرح"></div></div>
+<div class="row"><div><h2>مصحف ملون بأحكام التجويد</h2><p>نص مجمع الملك فهد، 604 صفحات لكل رواية. اضغط على كلمة فترى معناها وتسمع نطقها، أو اضغط مطولا فترى تفسير الآية.</p><ul class="key"><li><i style="background:#d6212b"></i>المدود</li><li><i style="background:#1f9d3f"></i>الغنة</li><li><i style="background:#1f7fd6"></i>القلقلة</li></ul></div><div class="crop"><img loading="lazy" src="img/mushaf.jpg" style="object-position:50% 22%" alt="صفحة من سورة البقرة برواية ورش بألوان التجويد"></div></div>
+<div class="row"><div><h2>دروس تلمسها وتسمعها</h2><p>أحكام ورش وحدها وأحكام حفص وحدها، ومخارج الحروف على رسم تفاعلي، ومعها علم الرسم والإعراب والصرف.</p></div><div class="crop"><img loading="lazy" src="img/makharij.jpg" style="object-position:50% 24%" alt="رسم مخارج الحروف"></div></div>
+</div></section>
+<section class="band dark"><div class="in"><h2>مزايا أخرى</h2><div class="more">
+<div><h3>اختبرني</h3><p>يكشف لك آية من السورة أو الجزء أو الحزب الذي تختاره، وتكمل أنت.</p></div>
+<div><h3>خريطة الحفظ</h3><p>ترى ما ثبت من حفظك، ويذكرك بموعد المراجعة.</p></div>
+<div><h3>اسأل القرآن</h3><p>تكتب سؤالك بالفصحى أو الدارجة، فيدلك على أقرب الآيات. لا يؤلف جوابا ولا يفتي.</p></div>
+<div><h3>مصحف الطلبة</h3><p>نسخة إضافية من ورش بخط مغربي: الفاء نقطتها تحت، والقاف نقطة واحدة فوق.</p></div>
+<div><h3>خمسة قراء</h3><p>ثلاثة لورش واثنان لحفص، مع تكرار الآية للحفظ.</p></div>
+<div><h3>خمسة مظاهر</h3><p>زليج فاس، وفسيفساء دمشق، وأقواس قرطبة، وزرقة الشاون، وليل الصحراء.</p></div></div></div></section>
+
+<section class="band" id="install"><div class="in"><h2>طريقة التثبيت</h2><ol>
+<li><h3>حمّل الملف</h3><p>اضغط على «حمّل التطبيق» من هاتف أندرويد، وانتظر حتى يكتمل (101 ميغا).</p></li>
+<li><h3>وافق على التثبيت</h3><p>افتح الملف. سيطلب هاتفك السماح بالتثبيت من المتصفح، لأن التطبيق ليس في متجر غوغل.</p></li>
+<li><h3>اختر روايتك</h3><p>افتح السلكة، واختر ورشا أو حفصا، ووافق على الميكروفون لتبدأ التسميع.</p></li></ol>
+<p style="margin-top:28px"><a class="btn" href="https://github.com/meissour/assalka/releases/latest/download/assalka.apk">حمّل التطبيق</a></p>
+<p class="small" style="margin-top:16px">للتحقق من الملف، بصمته SHA-256: <code>8df4dab18e829504cb9cfe6a42d7a0c2a9dd3623e20ddeeb69255c790ac922ec</code></p></div></section>
+<section class="band" style="background:#e2ebe1"><div class="in two">
+<div><h2>بصراحة</h2><ul><li>يراقب الكلمات والحروف، ولا يحكم على الحركات ولا المدود.</li><li>قد يخطئ. فهو يعينك، ولا يغنيك عن الشيخ.</li><li>دروس التجويد والرسم والنحو والصرف كتبت من كتبها المعروفة، ولم يراجعها شيخ بعد.</li><li>الإعراب جمع آليا، وقد يقع فيه خطأ.</li><li>لا توجد نسخة للآيفون.</li></ul></div>
+<div><h2>خصوصيتك</h2><ul><li>صوتك أثناء التسميع يعالج داخل هاتفك، ولا يسجل ولا يرسل.</li><li>لا حساب، ولا إعلانات.</li><li>الاستماع إلى القراء ونطق الكلمات يحتاج إلى الإنترنت.</li><li>البحث عن سورة بالصوت يستعمل خدمة الكلام في هاتفك، وقد تحتاج إلى الإنترنت.</li></ul></div></div></section>
+<section class="band"><div class="in"><h2>المصادر</h2><p style="margin-top:14px;max-width:52em">نص المصحف بروايتي ورش وحفص، والتفسير الميسر: مجمع الملك فهد لطباعة المصحف الشريف. معاني الكلمات: السراج في بيان غريب القرآن. الإعراب والصرف: مدونة MASAQ برخصة CC BY-NC 3.0. بقية المصادر والتراخيص مذكورة داخل التطبيق.</p></div></section>
+</main>
+<footer class="band"><h2 style="color:#f2cf7e">وقف إسلامي</h2><p>هذا البرنامج مجاني، ولا يحق بيعه.</p><p>الدال على الخير كفاعله. شارك هذه الصفحة مع من ينتفع بها.</p><p>للتواصل: <a href="mailto:meissour@gmail.com" dir="ltr">meissour@gmail.com</a></p></footer>
+</body></html>
